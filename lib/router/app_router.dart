@@ -1,0 +1,16 @@
+import 'package:flutter/material.dart';
+import '../presentation/pages/home_page.dart';
+import '../presentation/pages/user_page.dart';
+import '../presentation/pages/settings_page.dart';
+
+class AppRouter {
+  static const home = '/';
+  static const user = '/user';
+  static const settings = '/settings';
+
+  static final routes = <String, WidgetBuilder>{
+    home: (context) => const HomePage(),
+    user: (context) => const UserPage(),
+    settings: (context) => const SettingsPage(),
+  };
+}

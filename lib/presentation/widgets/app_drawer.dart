@@ -1,0 +1,51 @@
+import 'package:flutter/material.dart';
+import '../../../router/app_router.dart';
+
+class AppDrawer extends StatelessWidget {
+  const AppDrawer({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Drawer(
+      child: ListView(
+        padding: EdgeInsets.zero,
+        children: [
+          const DrawerHeader(
+            decoration: BoxDecoration(color: Colors.blue),
+            child: Text(
+              'Flutter Starter',
+              style: TextStyle(color: Colors.white, fontSize: 24),
+            ),
+          ),
+
+          // Home
+          ListTile(
+            leading: const Icon(Icons.home),
+            title: const Text('Home'),
+            onTap: () {
+              Navigator.pushReplacementNamed(context, AppRouter.home);
+            },
+          ),
+
+          // User
+          ListTile(
+            leading: const Icon(Icons.person),
+            title: const Text('User'),
+            onTap: () {
+              Navigator.pushReplacementNamed(context, AppRouter.user);
+            },
+          ),
+
+          // Settings
+          ListTile(
+            leading: const Icon(Icons.settings),
+            title: const Text('Settings'),
+            onTap: () {
+              Navigator.pushReplacementNamed(context, AppRouter.settings);
+            },
+          ),
+        ],
+      ),
+    );
+  }
+}
