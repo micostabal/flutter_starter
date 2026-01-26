@@ -36,6 +36,15 @@ class AppDrawer extends StatelessWidget {
             },
           ),
 
+          // Form
+          ListTile(
+            leading: const Icon(Icons.add),
+            title: const Text('Form'),
+            onTap: () {
+              Navigator.pushReplacementNamed(context, AppRouter.form);
+            },
+          ),
+
           // Settings
           ListTile(
             leading: const Icon(Icons.settings),
