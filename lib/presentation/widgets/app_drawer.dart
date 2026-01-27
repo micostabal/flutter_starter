@@ -36,6 +36,15 @@ class AppDrawer extends StatelessWidget {
             },
           ),
 
+          // Search
+          ListTile(
+            leading: const Icon(Icons.zoom_in_outlined),
+            title: const Text('Search'),
+            onTap: () {
+              Navigator.pushReplacementNamed(context, AppRouter.search);
+            },
+          ),
+
           // Form
           ListTile(
             leading: const Icon(Icons.add),
