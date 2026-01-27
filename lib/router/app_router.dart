@@ -11,7 +11,7 @@ class AppRouter {
   static const user = '/user';
   static const form = '/form';
   static const search = '/search';
-  static const product_details = '/products/details';
+  static const productDetails = '/products/details';
   static const settings = '/settings';
 
   static final routes = <String, WidgetBuilder>{
@@ -19,7 +19,7 @@ class AppRouter {
     user: (context) => const UserPage(),
     form: (context) => const FormPage(),
     search: (context) => const SearchPage(),
-    product_details: (context) => const ProductDetailsPage(),
+    productDetails: (context) => const ProductDetailsPage(),
     settings: (context) => const SettingsPage(),
   };
 }
