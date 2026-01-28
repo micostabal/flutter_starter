@@ -16,6 +16,13 @@ class SwiperPage extends StatelessWidget {
             Expanded(
               flex: 1,
               child: Container(
+                color: Colors.blue,
+                child: Center(child: Text("Title for section")),
+              ),
+            ),
+            Expanded(
+              flex: 3,
+              child: Container(
                 padding: const EdgeInsets.all(16.0),
                 child: GestureDetector(
                   onHorizontalDragEnd: (details) {
