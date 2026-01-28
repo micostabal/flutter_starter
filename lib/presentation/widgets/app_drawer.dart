@@ -54,6 +54,15 @@ class AppDrawer extends StatelessWidget {
             },
           ),
 
+          // Swiper
+          ListTile(
+            leading: const Icon(Icons.swipe),
+            title: const Text('Swiper'),
+            onTap: () {
+              Navigator.pushReplacementNamed(context, AppRouter.swiper);
+            },
+          ),
+
           // Settings
           ListTile(
             leading: const Icon(Icons.settings),

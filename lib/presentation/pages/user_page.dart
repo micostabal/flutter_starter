@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import '../widgets/app_drawer.dart';
 
+const imageUrl =
+    "https://pbs.twimg.com/profile_images/1593304942210478080/TUYae5z7_400x400.jpg";
+
 class UserPage extends StatelessWidget {
   const UserPage({super.key});
 
@@ -17,9 +20,7 @@ class UserPage extends StatelessWidget {
               children: [
                 Expanded(
                   child: CircleAvatar(
-                    backgroundImage: NetworkImage(
-                      "https://pbs.twimg.com/profile_images/1593304942210478080/TUYae5z7_400x400.jpg",
-                    ),
+                    backgroundImage: NetworkImage(imageUrl),
                     minRadius: 50,
                     maxRadius: 75,
                   ),
