@@ -18,6 +18,15 @@ class AppDrawer extends StatelessWidget {
             ),
           ),
 
+          // Login
+          ListTile(
+            leading: const Icon(Icons.person),
+            title: const Text('Login'),
+            onTap: () {
+              Navigator.pushReplacementNamed(context, AppRouter.login);
+            },
+          ),
+
           // Home
           ListTile(
             leading: const Icon(Icons.home),
