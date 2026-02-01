@@ -1,6 +1,9 @@
 # flutter_starter
 
-A new Flutter project.
+An example flutter project made for:
+- learning flutter
+- creating classic components and patterns
+- interacting with flutter api
 
 ## Getting Started
 
